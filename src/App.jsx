@@ -189,7 +189,7 @@ const AppContent = () => {
         <div className="container nav-container">
           <a href="#" className="logo" onClick={() => setCurrentView('home')}>
             <div className="logo-icon">🐾</div>
-            <span>MOHINI</span>
+            <span>PawPatrol</span>
           </a>
 
           <nav className="nav-links">
@@ -341,7 +341,7 @@ const AppContent = () => {
                     Animal Their <span>Forever</span> Home
                   </h1>
                   <p className="hero-subtitle">
-                    MOHINI is a responsive pet adoption platform helping connect stray animals and local NGO shelters with caring adoptive families across India.
+                    PawPatrol is a responsive pet adoption platform helping connect stray animals and local NGO shelters with caring adoptive families across India.
                   </p>
                   <div className="hero-actions">
                     <button className="btn btn-primary" onClick={() => setCurrentView('directory')}>
@@ -516,7 +516,7 @@ const AppContent = () => {
               <div className="section-header">
                 <span className="section-tag">Happy Tails</span>
                 <h2 className="section-title">Success Stories</h2>
-                <p className="section-desc">MOHINI connects hundreds of pets with loving owners. Here are some of our favorite happy beginning.</p>
+                <p className="section-desc">PawPatrol connects hundreds of pets with loving owners. Here are some of our favorite happy beginning.</p>
               </div>
 
               <div className="stories-grid">
@@ -865,10 +865,10 @@ const AppContent = () => {
             <div className="footer-about">
               <a href="#" className="logo" style={{ color: '#FFFFFF', marginBottom: '16px' }}>
                 <div className="logo-icon">🐾</div>
-                <span>MOHINI</span>
+                <span>PawPatrol</span>
               </a>
               <p>
-                MOHINI is dedicated to helping stray and abandoned animals find loving homes. We connect shelters and rescuers with adopters, and manage emergency distress rescues across major cities.
+                PawPatrol is dedicated to helping stray and abandoned animals find loving homes. We connect shelters and rescuers with adopters, and manage emergency distress rescues across major cities.
               </p>
             </div>
 
@@ -885,9 +885,9 @@ const AppContent = () => {
             <div>
               <h4 className="footer-title">Pre-Seeded Logins</h4>
               <ul className="footer-links" style={{ color: '#B8AFA7', fontSize: '0.85rem' }}>
-                <li>Adopter: <code>adopter@mohini.org</code></li>
-                <li>Shelter: <code>shelter@mohini.org</code></li>
-                <li>Admin: <code>admin@mohini.org</code></li>
+                <li>Adopter: <code>adopter@pawpatrol.org</code></li>
+                <li>Shelter: <code>shelter@pawpatrol.org</code></li>
+                <li>Admin: <code>admin@pawpatrol.org</code></li>
                 <li>Password: <code>password</code></li>
               </ul>
             </div>
@@ -911,7 +911,7 @@ const AppContent = () => {
           </div>
 
           <div className="footer-bottom">
-            <p>&copy; {new Date().getFullYear()} MOHINI Animal Adoption. All Rights Reserved. Made for Animal Welfare.</p>
+            <p>&copy; {new Date().getFullYear()} PawPatrol Animal Adoption. All Rights Reserved. Made for Animal Welfare.</p>
             <div style={{ display: 'flex', gap: '16px' }}>
               <a href="#" style={{ color: 'inherit' }}>Privacy Policy</a>
               <a href="#" style={{ color: 'inherit' }}>Terms of Service</a>

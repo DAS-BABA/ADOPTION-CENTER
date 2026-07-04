@@ -54,7 +54,7 @@ const ShelterDashboard = () => {
           <div>
             <h4 style={{ margin: 0, color: '#B45309', fontSize: '1rem' }}>Pending Account Verification</h4>
             <p style={{ margin: '4px 0 0 0', fontSize: '0.85rem' }}>
-              Your organization profile is currently being reviewed by MOHINI Administrators. 
+              Your organization profile is currently being reviewed by PawPatrol Administrators. 
               While you can publish listings and chat with applicants, a "Pending Verification" notice will be shown on profiles. 
               Stray rescue operations will unlock once verified.
             </p>

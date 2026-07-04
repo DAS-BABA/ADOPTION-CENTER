@@ -40,13 +40,13 @@ const AuthModal = ({ onClose }) => {
 
   const handlePreFill = (type) => {
     if (type === 'adopter') {
-      setEmail('adopter@mohini.org');
+      setEmail('adopter@pawpatrol.org');
       setPassword('password');
     } else if (type === 'shelter') {
-      setEmail('shelter@mohini.org');
+      setEmail('shelter@pawpatrol.org');
       setPassword('password');
     } else if (type === 'admin') {
-      setEmail('admin@mohini.org');
+      setEmail('admin@pawpatrol.org');
       setPassword('password');
     }
     setIsLoginTab(true);
@@ -64,7 +64,7 @@ const AuthModal = ({ onClose }) => {
             {isLoginTab ? 'Welcome Back' : 'Create Account'}
           </h2>
           <p style={{ color: 'var(--text-muted)' }}>
-            {isLoginTab ? 'Sign in to connect with shelters and adopt pets.' : 'Join MOHINI and start listing or adopting pets.'}
+            {isLoginTab ? 'Sign in to connect with shelters and adopt pets.' : 'Join PawPatrol and start listing or adopting pets.'}
           </p>
         </div>
 

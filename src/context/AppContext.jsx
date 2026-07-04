@@ -6,7 +6,7 @@ export const AppContext = createContext();
 const DEFAULT_USERS = [
   {
     id: 'adopter1',
-    email: 'adopter@mohini.org',
+    email: 'adopter@pawpatrol.org',
     password: 'password',
     name: 'Rahul Sharma',
     role: 'adopter',
@@ -16,7 +16,7 @@ const DEFAULT_USERS = [
   },
   {
     id: 'shelter1',
-    email: 'shelter@mohini.org',
+    email: 'shelter@pawpatrol.org',
     password: 'password',
     name: 'Happy Paws Shelter',
     role: 'shelter',
@@ -29,7 +29,7 @@ const DEFAULT_USERS = [
   },
   {
     id: 'shelter2',
-    email: 'shelter2@mohini.org',
+    email: 'shelter2@pawpatrol.org',
     password: 'password',
     name: 'Save Our Strays NGO',
     role: 'shelter',
@@ -42,9 +42,9 @@ const DEFAULT_USERS = [
   },
   {
     id: 'admin1',
-    email: 'admin@mohini.org',
+    email: 'admin@pawpatrol.org',
     password: 'password',
-    name: 'Mohini Admin',
+    name: 'PawPatrol Admin',
     role: 'admin',
     avatar: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&q=80&w=150'
   }
@@ -295,7 +295,7 @@ const DEFAULT_SUCCESS_STORIES = [
     petName: 'Rocky',
     petSpecies: 'Dog',
     image: 'https://images.unsplash.com/photo-1503256207526-0d5d80fa2f47?auto=format&fit=crop&q=80&w=600',
-    content: 'Rocky was listed as an older pup who was energetic but highly anxious. After adopting him through Mohini, we worked with a trainer and gave him a safe space. Now, he is the most well-behaved, loving family protector we could have ever dreamed of! Adoption truly changes lives.',
+    content: 'Rocky was listed as an older pup who was energetic but highly anxious. After adopting him through PawPatrol, we worked with a trainer and gave him a safe space. Now, he is the most well-behaved, loving family protector we could have ever dreamed of! Adoption truly changes lives.',
     approved: true,
     date: '2026-06-15'
   },
@@ -305,7 +305,7 @@ const DEFAULT_SUCCESS_STORIES = [
     petName: 'Mimi',
     petSpecies: 'Cat',
     image: 'https://images.unsplash.com/photo-1533738363-b7f9aef128ce?auto=format&fit=crop&q=80&w=600',
-    content: 'Mimi was rescued from a drain pipe and spent two months at Happy Paws Shelter. I saw her profile on Mohini, applied, and adopted her. Today, she is the absolute queen of our apartment, demanding chin scratches and warming our hearts every single day.',
+    content: 'Mimi was rescued from a drain pipe and spent two months at Happy Paws Shelter. I saw her profile on PawPatrol, applied, and adopted her. Today, she is the absolute queen of our apartment, demanding chin scratches and warming our hearts every single day.',
     approved: true,
     date: '2026-06-28'
   }
@@ -325,7 +325,7 @@ const DEFAULT_APPLICATIONS = [
     petPhoto: 'https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&q=80&w=200',
     adopterId: 'adopter1',
     adopterName: 'Rahul Sharma',
-    adopterEmail: 'adopter@mohini.org',
+    adopterEmail: 'adopter@pawpatrol.org',
     shelterId: 'shelter1',
     status: 'Pending',
     submittedAt: '2026-07-04T10:20:00Z',
@@ -339,7 +339,7 @@ const DEFAULT_APPLICATIONS = [
 
 const DEFAULT_NOTIFICATIONS = [
   { id: 'notif1', userId: 'shelter1', title: 'New Adoption Application', message: 'Rahul Sharma submitted an application for Simba.', type: 'application', read: false, createdAt: '2026-07-04T10:20:00Z' },
-  { id: 'notif2', userId: 'adopter1', title: 'Welcome to Mohini!', message: 'Thank you for joining our community. Start exploring pets and saving lives.', type: 'general', read: false, createdAt: '2026-07-04T09:00:00Z' }
+  { id: 'notif2', userId: 'adopter1', title: 'Welcome to PawPatrol!', message: 'Thank you for joining our community. Start exploring pets and saving lives.', type: 'general', read: false, createdAt: '2026-07-04T09:00:00Z' }
 ];
 
 export const AppProvider = ({ children }) => {
@@ -355,30 +355,30 @@ export const AppProvider = ({ children }) => {
   };
 
   // State Definitions
-  const [users, setUsers] = useState(() => getLocalStorage('mohini_users', DEFAULT_USERS));
-  const [currentUser, setCurrentUser] = useState(() => getLocalStorage('mohini_current_user', null));
-  const [pets, setPets] = useState(() => getLocalStorage('mohini_pets', DEFAULT_PETS));
-  const [campaigns, setCampaigns] = useState(() => getLocalStorage('mohini_campaigns', DEFAULT_CAMPAIGNS));
-  const [rescues, setRescues] = useState(() => getLocalStorage('mohini_rescues', DEFAULT_RESCUES));
-  const [successStories, setSuccessStories] = useState(() => getLocalStorage('mohini_stories', DEFAULT_SUCCESS_STORIES));
-  const [chats, setChats] = useState(() => getLocalStorage('mohini_chats', DEFAULT_CHATS));
-  const [applications, setApplications] = useState(() => getLocalStorage('mohini_applications', DEFAULT_APPLICATIONS));
-  const [notifications, setNotifications] = useState(() => getLocalStorage('mohini_notifications', DEFAULT_NOTIFICATIONS));
-  const [favorites, setFavorites] = useState(() => getLocalStorage('mohini_favorites', []));
-  const [theme, setTheme] = useState(() => getLocalStorage('mohini_theme', 'light'));
+  const [users, setUsers] = useState(() => getLocalStorage('pawpatrol_users', DEFAULT_USERS));
+  const [currentUser, setCurrentUser] = useState(() => getLocalStorage('pawpatrol_current_user', null));
+  const [pets, setPets] = useState(() => getLocalStorage('pawpatrol_pets', DEFAULT_PETS));
+  const [campaigns, setCampaigns] = useState(() => getLocalStorage('pawpatrol_campaigns', DEFAULT_CAMPAIGNS));
+  const [rescues, setRescues] = useState(() => getLocalStorage('pawpatrol_rescues', DEFAULT_RESCUES));
+  const [successStories, setSuccessStories] = useState(() => getLocalStorage('pawpatrol_stories', DEFAULT_SUCCESS_STORIES));
+  const [chats, setChats] = useState(() => getLocalStorage('pawpatrol_chats', DEFAULT_CHATS));
+  const [applications, setApplications] = useState(() => getLocalStorage('pawpatrol_applications', DEFAULT_APPLICATIONS));
+  const [notifications, setNotifications] = useState(() => getLocalStorage('pawpatrol_notifications', DEFAULT_NOTIFICATIONS));
+  const [favorites, setFavorites] = useState(() => getLocalStorage('pawpatrol_favorites', []));
+  const [theme, setTheme] = useState(() => getLocalStorage('pawpatrol_theme', 'light'));
 
   // Sync state with localStorage on changes
-  useEffect(() => { localStorage.setItem('mohini_users', JSON.stringify(users)); }, [users]);
-  useEffect(() => { localStorage.setItem('mohini_current_user', JSON.stringify(currentUser)); }, [currentUser]);
-  useEffect(() => { localStorage.setItem('mohini_pets', JSON.stringify(pets)); }, [pets]);
-  useEffect(() => { localStorage.setItem('mohini_campaigns', JSON.stringify(campaigns)); }, [campaigns]);
-  useEffect(() => { localStorage.setItem('mohini_rescues', JSON.stringify(rescues)); }, [rescues]);
-  useEffect(() => { localStorage.setItem('mohini_stories', JSON.stringify(successStories)); }, [successStories]);
-  useEffect(() => { localStorage.setItem('mohini_chats', JSON.stringify(chats)); }, [chats]);
-  useEffect(() => { localStorage.setItem('mohini_applications', JSON.stringify(applications)); }, [applications]);
-  useEffect(() => { localStorage.setItem('mohini_notifications', JSON.stringify(notifications)); }, [notifications]);
-  useEffect(() => { localStorage.setItem('mohini_favorites', JSON.stringify(favorites)); }, [favorites]);
-  useEffect(() => { localStorage.setItem('mohini_theme', JSON.stringify(theme)); }, [theme]);
+  useEffect(() => { localStorage.setItem('pawpatrol_users', JSON.stringify(users)); }, [users]);
+  useEffect(() => { localStorage.setItem('pawpatrol_current_user', JSON.stringify(currentUser)); }, [currentUser]);
+  useEffect(() => { localStorage.setItem('pawpatrol_pets', JSON.stringify(pets)); }, [pets]);
+  useEffect(() => { localStorage.setItem('pawpatrol_campaigns', JSON.stringify(campaigns)); }, [campaigns]);
+  useEffect(() => { localStorage.setItem('pawpatrol_rescues', JSON.stringify(rescues)); }, [rescues]);
+  useEffect(() => { localStorage.setItem('pawpatrol_stories', JSON.stringify(successStories)); }, [successStories]);
+  useEffect(() => { localStorage.setItem('pawpatrol_chats', JSON.stringify(chats)); }, [chats]);
+  useEffect(() => { localStorage.setItem('pawpatrol_applications', JSON.stringify(applications)); }, [applications]);
+  useEffect(() => { localStorage.setItem('pawpatrol_notifications', JSON.stringify(notifications)); }, [notifications]);
+  useEffect(() => { localStorage.setItem('pawpatrol_favorites', JSON.stringify(favorites)); }, [favorites]);
+  useEffect(() => { localStorage.setItem('pawpatrol_theme', JSON.stringify(theme)); }, [theme]);
 
   // Auth Operations
   const login = (email, password) => {
@@ -408,7 +408,7 @@ export const AppProvider = ({ children }) => {
     };
     setUsers(prev => [...prev, newUser]);
     setCurrentUser(newUser);
-    addNotification(newUser.id, 'Welcome to Mohini!', 'Registration completed successfully.', 'general');
+    addNotification(newUser.id, 'Welcome to PawPatrol!', 'Registration completed successfully.', 'general');
     return { success: true, user: newUser };
   };
 
@@ -471,7 +471,7 @@ export const AppProvider = ({ children }) => {
       id: `app_${Date.now()}`,
       adopterId: currentUser?.id || 'adopter1',
       adopterName: currentUser?.name || 'Rahul Sharma',
-      adopterEmail: currentUser?.email || 'adopter@mohini.org',
+      adopterEmail: currentUser?.email || 'adopter@pawpatrol.org',
       petName: pet?.name || 'Unknown Pet',
       petPhoto: pet?.photo || '',
       shelterId: pet?.ownerId || 'shelter1',

@@ -156,7 +156,7 @@ const DonationModal = ({ campaign = null, onClose }) => {
             <div className="card-preview" style={{ marginBottom: '20px' }}>
               <div className="card-preview-header">
                 <CreditCard size={32} />
-                <span style={{ fontWeight: 'bold', fontSize: '0.75rem', letterSpacing: '1px' }}>MOHINI PAY</span>
+                <span style={{ fontWeight: 'bold', fontSize: '0.75rem', letterSpacing: '1px' }}>PAWPATROL PAY</span>
               </div>
               <div className="card-number">
                 {cardNumber || '•••• •••• •••• ••••'}
